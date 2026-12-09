@@ -1,20 +1,20 @@
 {
-  "name": "pinyintokenizer",
-  "package": "pinyintokenizer",
-  "version": "1.0.0",
-  "title": "مكتبة pinyintokenizer — مكتبة pinyintokenizer للغة APL للغة APL",
-  "description": "مكتبة pinyintokenizer للغة APL. كلمات عربية للغة APL تلف حزمة pinyintokenizer.",
-  "entry": "pinyintokenizer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pinyintokenizer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pinyintokenizer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pinyintokenizer"
+ "name": "pinyintokenizer",
+ "package": "pinyintokenizer",
+ "version": "1.0.0",
+ "title": "مكتبة pinyintokenizer للغة APL",
+ "description": "مكتبة pinyintokenizer للغة APL. كلمات عربية للغة APL تلف حزمة pinyintokenizer.",
+ "entry": "pinyintokenizer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pinyintokenizer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pinyintokenizer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pinyintokenizer"
 }
