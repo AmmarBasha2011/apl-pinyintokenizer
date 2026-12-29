@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pinyintokenizer للغة APL
 
 مكتبة pinyintokenizer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pinyintokenizer`.
